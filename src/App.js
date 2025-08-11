@@ -1,12 +1,9 @@
-
-import Xcountry from './CountrieSearch';
 import './App.css';
+import DisplayName from './DisplayName';
 
 function App() {
   return (
-    <div>
-      <Xcountry />
-    </div>
+    <DisplayName/>
   );
 }
 
